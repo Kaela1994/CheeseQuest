@@ -832,4 +832,8 @@ img {
   .gallery-grid {
     grid-template-columns: repeat(3, 1fr);
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 7db97e10ac9a7b1b17752996cbb0446b2183d2d4
