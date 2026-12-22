@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cheese Quest | Artisanal Cheese Boards</title>
+  <meta name="description" content="Handcrafted, medieval-inspired artisanal cheese and charcuterie boards for gatherings, game nights, and events in the Denver Metro area.">
+
+  <!-- Google Fonts: Cinzel & Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo">Cheese Quest</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#quest-board" class="nav-link">Quest Board</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#order" class="nav-link nav-cta">Start a Quest</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Artisanal Cheese &amp; Charcuterie</p>
+        <h1>Feasts Worthy of the Realm</h1>
+        <p class="hero-subtitle">
+          Curated cheeses, cured meats, seasonal fruits, and local accompaniments—crafted for game nights, tavern gatherings, and celebrations across the Denver Metro area.
+        </p>
+        <a href="#quest-board" class="btn-primary">View the Quest Board</a>
+      </div>
+    </section>
+
+    <!-- Medieval Tavern Quest Board -->
+    <section id="quest-board" class="section-quest-board">
+      <div class="container">
+        <div class="wood-board">
+          <!-- Forged-Iron Corner Brackets (Decorative) -->
+          <div class="iron-corner corner-tl" aria-hidden="true"></div>
+          <div class="iron-corner corner-tr" aria-hidden="true"></div>
+          <div class="iron-corner corner-bl" aria-hidden="true"></div>
+          <div class="iron-corner corner-br" aria-hidden="true"></div>
+
+          <!-- Carved Wooden Plaque -->
+          <div class="board-plaque">
+            <h2>The Quest Board</h2>
+            <p class="plaque-sub">Choose your provision tier to begin</p>
+          </div>
+
+          <!-- Pinned Parchment Notices -->
+          <div class="quest-grid">
+
+            <!-- Tier 1 -->
+            <article class="quest-card card-tilt-1">
+              <div class="pin pin-iron" aria-hidden="true"></div>
+              <div class="card-header">
+                <h3>The Adventurer's Pack</h3>
+                <p class="card-serves">Serves 2–4</p>
+              </div>
+              <p class="card-price">$65</p>
+              <ul class="card-details">
+                <li>3 artisanal cheeses &amp; 2 cured meats</li>
+                <li>Seasonal fruit, nuts &amp; dark chocolate</li>
+                <li>Local honey &amp; artisan crackers</li>
+              </ul>
+              <button
+                type="button"
+                class="btn-quest"
+                data-board="The Adventurer's Pack ($65)"
+              >
+                Accept Quest
+              </button>
+            </article>
+
+            <!-- Tier 2 (Most Popular) -->
+            <article class="quest-card quest-card--popular card-tilt-2">
+              <div class="pin pin-brass" aria-hidden="true"></div>
+              <div class="wax-seal" aria-label="Most Popular">
+                <span>Most<br>Popular</span>
+              </div>
+              <div class="card-header">
+                <h3>The Tavern Table</h3>
+                <p class="card-serves">Serves 6–8</p>
+              </div>
+              <p class="card-price">$115</p>
+              <ul class="card-details">
+                <li>4 artisanal cheeses &amp; 3 cured meats</li>
+                <li>Olives, cornichons &amp; seasonal produce</li>
+                <li>Local jam, honeycomb &amp; crostini</li>
+              </ul>
+              <button
+                type="button"
+                class="btn-quest"
+                data-board="The Tavern Table ($115)"
+              >
+                Accept Quest
+              </button>
+            </article>
+
+            <!-- Tier 3 -->
+            <article class="quest-card card-tilt-3">
+              <div class="pin pin-iron" aria-hidden="true"></div>
+              <div class="card-header">
+                <h3>The Royal Treasury</h3>
+                <p class="card-serves">Serves 10–14</p>
+              </div>
+              <p class="card-price">$185</p>
+              <ul class="card-details">
+                <li>5 specialty cheeses &amp; 4 charcuterie cuts</li>
+                <li>Brined antipasti, dried &amp; fresh fruit</li>
+                <li>Dual spreads, nuts &amp; gourmet crackers</li>
+              </ul>
+              <button
+                type="button"
+                class="btn-quest"
+                data-board="The Royal Treasury ($185)"
+              >
+                Accept Quest
+              </button>
+            </article>
+
+            <!-- Tier 4 -->
+            <article class="quest-card card-tilt-4">
+              <div class="pin pin-brass" aria-hidden="true"></div>
+              <div class="card-header">
+                <h3>The Dragon's Hoard</h3>
+                <p class="card-serves">Serves 18–25</p>
+              </div>
+              <p class="card-price">$295</p>
+              <ul class="card-details">
+                <li>7 curated cheeses &amp; 5 charcuterie cuts</li>
+                <li>Abundant seasonal fruit, herbs &amp; sweets</li>
+                <li>Full accompaniment flight &amp; breads</li>
+              </ul>
+              <button
+                type="button"
+                class="btn-quest"
+                data-board="The Dragon's Hoard ($295)"
+              >
+                Accept Quest
+              </button>
+            </article>
+
+          </div>
+
+          <!-- Pinned Tavern Notice Scrap -->
+          <aside class="tavern-scrap" aria-label="Special accommodations notice">
+            <div class="pin pin-iron pin-small" aria-hidden="true"></div>
+            <p>
+              <strong>Tavern Notice:</strong> Vegetarian, gluten-free, and nut-free boards are gladly crafted upon request. Planning a grand feast? Ask about custom grazing tables below!
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-gallery">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Recent Provisions</h2>
+          <p>A glimpse at boards crafted for past quests and celebrations.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <div class="gallery-image-wrap">
+              <!-- Replace the div below with your photo:
+              <img src="images/board1.jpg" alt="The Tavern Table cheese board with figs and honeycomb">
+              -->
+              <div class="gallery-placeholder">
+                <span>Photo 1</span>
+                <small>images/board1.jpg</small>
+              </div>
+            </div>
+            <figcaption>Autumn Harvest Tavern Table</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-image-wrap">
+              <!-- <img src="images/board2.jpg" alt="The Adventurer's Pack date night board"> -->
+              <div class="gallery-placeholder">
+                <span>Photo 2</span>
+                <small>images/board2.jpg</small>
+              </div>
+            </div>
+            <figcaption>Cozy Campaign Adventurer's Pack</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-image-wrap">
+              <!-- <img src="images/board3.jpg" alt="The Royal Treasury party board"> -->
+              <div class="gallery-placeholder">
+                <span>Photo 3</span>
+                <small>images/board3.jpg</small>
+              </div>
+            </div>
+            <figcaption>Solstice Royal Treasury</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-image-wrap">
+              <!-- <img src="images/board4.jpg" alt="Vegetarian artisanal cheese spread"> -->
+              <div class="gallery-placeholder">
+                <span>Photo 4</span>
+                <small>images/board4.jpg</small>
+              </div>
+            </div>
+            <figcaption>Woodland Vegetarian Spread</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-image-wrap">
+              <!-- <img src="images/board5.jpg" alt="The Dragon's Hoard banquet board"> -->
+              <div class="gallery-placeholder">
+                <span>Photo 5</span>
+                <small>images/board5.jpg</small>
+              </div>
+            </div>
+            <figcaption>Guild Banquet Dragon's Hoard</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-image-wrap">
+              <!-- <img src="images/board6.jpg" alt="Close up of aged cheddar, brie, and local honey"> -->
+              <div class="gallery-placeholder">
+                <span>Photo 6</span>
+                <small>images/board6.jpg</small>
+              </div>
+            </div>
+            <figcaption>Aged Cheddar, Brie &amp; Local Honey</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section-faq">
+      <div class="container container-narrow">
+        <div class="section-heading">
+          <h2>Tavern Lore &amp; FAQs</h2>
+          <p>Everything you need to know before placing an order.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How far in advance should I order?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Please submit your request at least <strong>72 hours in advance</strong> for standard boards, and 1–2 weeks ahead for Dragon's Hoard orders or custom grazing tables. Need a last-minute board? Reach out and I'll let you know if I can squeeze you in.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can you accommodate dietary restrictions?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Yes! Vegetarian, gluten-free (crackers packed separately), and nut-free boards are available at no extra charge. Please note any allergies in the order form so I can take extra care during prep.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Do you offer pickup and delivery?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Local pickup is free in the Denver Metro area. Delivery is available within 20 miles for a small flat fee based on distance—just include your event neighborhood in the form.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How does payment and confirmation work?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Once you submit your quest request below, I'll confirm availability within 24 hours and send a digital invoice. Your date is locked in once the invoice is paid.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order Inquiry Form (Netlify Ready) -->
+    <section id="order" class="section-order">
+      <div class="container container-narrow">
+        <div class="order-card">
+          <div class="section-heading">
+            <h2>Send a Raven</h2>
+            <p>Tell me about your gathering and I'll reply within 24 hours to confirm your board.</p>
+          </div>
+
+          <form
+            name="cheese-quest-order"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            class="order-form"
+          >
+            <!-- Required hidden fields for Netlify Forms -->
+            <input type="hidden" name="form-name" value="cheese-quest-order">
+            <p class="sr-only">
+              <label>Don't fill this out if you're human: <input name="bot-field"></label>
+            </p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="customer-name">Your Name</label>
+                <input type="text" id="customer-name" name="name" required placeholder="e.g. Morgan Reed">
+              </div>
+
+              <div class="form-group">
+                <label for="customer-email">Email Address</label>
+                <input type="email" id="customer-email" name="email" required placeholder="you@example.com">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="event-date">Event Date</label>
+                <input type="date" id="event-date" name="event_date" required>
+              </div>
+
+              <div class="form-group">
+                <label for="guest-count">Estimated Guests</label>
+                <input type="number" id="guest-count" name="guest_count" min="1" max="200" placeholder="e.g. 8" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="board-select">Select Your Quest Tier</label>
+              <select id="board-select" name="board_tier" required>
+                <option value="" disabled selected>Choose a board...</option>
+                <option value="The Adventurer's Pack ($65)">The Adventurer's Pack ($65 · Serves 2–4)</option>
+                <option value="The Tavern Table ($115)">The Tavern Table ($115 · Serves 6–8)</option>
+                <option value="The Royal Treasury ($185)">The Royal Treasury ($185 · Serves 10–14)</option>
+                <option value="The Dragon's Hoard ($295)">The Dragon's Hoard ($295 · Serves 18–25)</option>
+                <option value="Custom Grazing Table">Custom Grazing Table / Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="order-notes">Dietary Needs, Pickup/Delivery, or Flavor Requests</label>
+              <textarea
+                id="order-notes"
+                name="notes"
+                rows="4"
+                placeholder="Let me know about allergies, favorite cheeses, or your Denver Metro neighborhood if you'd like delivery."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-submit">Submit Quest Request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Cheese Quest</p>
+      <p class="footer-meta">Handcrafted Artisanal Cheese Boards · Denver Metro, CO</p>
+      <p class="footer-copy">&copy; 2026 Cheese Quest. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js" defer></script>
+</body>
+</html>
