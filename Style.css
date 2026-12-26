@@ -1,23 +1,33 @@
 /* =========================================
    1. Base Variables & Reset (Mobile-First)
    ========================================= */
-:root {
-  --parchment-bg: #f6efe2;
-  --parchment-card: #f3e5c8;
-  --parchment-edge: #dfc89e;
+
+@font-face {
+  font-family: 'Maragsa';
+  src: url('fonts/maragsa.woff2') format('woff2'),
+       url('fonts/maragsa.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+   :root {
+  --parchment-bg: #f7f0e3;
+  --parchment-card: #f2e6d0;
+  --parchment-edge: #dfd0b4;
   --espresso: #2b1d14;
   --espresso-soft: #4e3829;
-  --burgundy: #7a1f24;
-  --burgundy-dark: #591418;
-  --gold: #c6963c;
-  --gold-light: #e2bc6b;
+  --burgundy: #591c27;
+  --burgundy-dark: #3b1119;
+  --gold: #9e733b;
+  --gold-light: #cca86e;
   --wood-dark: #2c1b10;
   --wood-mid: #4a2e1b;
   --wood-light: #5c3a22;
   --iron: #2f2f31;
   --iron-highlight: #58585c;
-  --font-display: 'Cinzel', Georgia, serif;
-  --font-body: 'Lora', Georgia, serif;
+  --font-display: 'Maragsa', Georgia, serif;
+  --font-body: 'EB Garamond', Georgia, serif;
 }
 
 *,
