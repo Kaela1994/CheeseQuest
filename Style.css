@@ -268,7 +268,7 @@ img {
 .wood-board {
  background-image:
    linear-gradient(rgba(20, 12, 6, 0.35), rgba(20, 12, 6, 0.35)),
-   url(".../images/board.jpg");
+   url("../images/board.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
