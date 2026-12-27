@@ -807,3 +807,9 @@ img {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 18px; /* Browser default is 16px; try 19px or 20px if it still feels small */
+  }
+}
