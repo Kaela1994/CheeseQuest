@@ -350,7 +350,7 @@ img {
   padding-right: 4.5rem;
 }
 
-/* Iron Nail & Brass Tack Pins */
+/* Iron Nail Tack Pins */
 .pin {
   position: absolute;
   top: 12px;
@@ -364,10 +364,6 @@ img {
 
 .pin-iron {
   background: radial-gradient(circle at 35% 30%, #86868b, #232325 70%);
-}
-
-.pin-brass {
-  background: radial-gradient(circle at 35% 30%, #f5da8c, #9a6c1c 70%);
 }
 
 .pin-small {
@@ -770,8 +766,8 @@ img {
     gap: 2rem;
   }
 
-  .card-tilt-1 { transform: rotate(-1.2deg); }
-  .card-tilt-2 { transform: rotate(1deg); }
+  .card-tilt-1 { transform: rotate(-1deg); }
+  .card-tilt-2 { transform: rotate(0.8deg); }
   .card-tilt-3 { transform: rotate(0.8deg); }
   .card-tilt-4 { transform: rotate(-1deg); }
 
@@ -803,13 +799,11 @@ img {
 }
 
 @media (min-width: 1024px) {
+  html {
+    font-size: 20px;
+  }
+
   .gallery-grid {
     grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (min-width: 1024px) {
-  html {
-    font-size: 20px; /* Browser default is 16px; try 19px or 20px if it still feels small */
   }
 }
