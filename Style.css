@@ -57,6 +57,23 @@ h1, h2, h3, h4 {
   line-height: 1.25;
 }
 
+.header-box {
+  display: inline-block;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 2rem 3rem;
+
+  background-color: var(--parchment-card);
+  color: var(--burgundy);
+
+  border: 2px solid var(--burgundy);
+  outline: 1px solid var(--parchment-edge)
+  outline-offset: -9px;
+  border-radius: 2px;
+
+  box-shadow: 3px 5px 12px rgba(20, 10, 5, 0.4);
+}
+
 p {
   margin: 0 0 1rem;
 }
@@ -803,6 +820,9 @@ img {
     font-size: 20px;
   }
 
+@media (max-width: 600px) {
+  padding: 1.5rem 1.25rem;
+}
   .gallery-grid {
     grid-template-columns: repeat(3, 1fr);
   }
