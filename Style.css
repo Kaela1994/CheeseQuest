@@ -222,7 +222,7 @@ img {
   margin: 0 auto;
   padding: 2.25rem 3rem;
 
-  background-color: var(--burgundy);
+  background-color: var(--parchment);
   color: var(--parchment-card);
 
   border: 2px solid var(--burgundy-dark);
