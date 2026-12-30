@@ -195,7 +195,7 @@ img {
 }
 
 .nav-cta {
-  background-color: var(--burgundy);
+  background-color: var(--espresso);
   color: #fff;
   text-align: center;
   border: 1px solid var(--gold);
@@ -222,7 +222,7 @@ img {
   margin: 0 auto;
   padding: 2.25rem 3rem;
 
-  background-color: var(--parchment);
+  background-color: var(--burgundy);
   color: var(--parchment-card);
 
   border: 2px solid var(--burgundy-dark);
