@@ -298,10 +298,12 @@ img {
    4. Medieval Wooden Quest Board
    ========================================= */
 .section-quest-board {
-  padding: 2rem 1.25rem;
+  padding: 2.5rem 0;
 }
 
 .wood-board {
+padding: 2rem 1.25rem 2.25rem;
+
 background-image:
    linear-gradient(rgba(20, 12, 6, 0.35), rgba(20, 12, 6, 0.35)),
    url("images/board.jpg");
