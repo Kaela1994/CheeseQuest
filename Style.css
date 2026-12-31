@@ -241,7 +241,7 @@ img {
   color: var(--parchment-card);
 
   border: 2px solid var(--burgundy-dark);
-  outline: 1px solid rgba(242, 230, 208, 0.45);
+  outline: 1px solid var(--gold-light);
   outline-offset: -10px;
   border-radius: 2px;
   box-shadow: 0 6px 18px rgba(20, 10, 5, 0.45);
