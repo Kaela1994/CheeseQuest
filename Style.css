@@ -306,7 +306,6 @@ img {
 .wood-board {
   position: relative;
   border-radius: 10px;
-  overflow: hidden;
 
   background-image:
    linear-gradient(rgba(20, 12, 6, 0.35), rgba(20, 12, 6, 0.35)),
@@ -315,7 +314,7 @@ img {
   background-position: center;
   background-repeat: no-repeat;
  
- border: 16px solid #3a2213;
+ border: 12px solid #3a2213;
   border-top-color: #52321e;
   border-left-color: #462a18;
   border-right-color: #29160b;
@@ -350,10 +349,10 @@ img {
   transform: translate(-50%, -50%);
 }
 
-.corner-tl { top: 0; left: 0; border-bottom-right-radius: 6px; }
-.corner-tr { top: 0; right: 0; border-bottom-left-radius: 6px; }
-.corner-bl { bottom: 0; left: 0; border-top-right-radius: 6px; }
-.corner-br { bottom: 0; right: 0; border-top-left-radius: 6px; }
+.corner-tl { top: -12px; left: -12px;   border-radius: 10px 0 6px 0; }
+.corner-tr { top: -12px; right: -12px;  border-radius: 0 10px 0 6px; }
+.corner-bl { bottom: -12px; left: -12px;  border-radius: 0 6px 0 10px; }
+.corner-br { bottom: -12px; right: -12px; border-radius: 6px 0 10px 0; }
 
 /* Carved Wooden Plaque */
 .board-plaque {
