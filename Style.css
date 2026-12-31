@@ -182,7 +182,7 @@ img {
   text-decoration: none;
 }
 
-.nav-link:not(.nav-link nav-cta):after {
+.nav-link:not(.nav-cta):after {
   content: "";
   position: absolute;
   left: 0;
@@ -195,13 +195,13 @@ img {
   transition: transform 0.25s ease;
 }
 
-.nav-link:not(.nav-link nav-cta):hover,
-.nav-link:not(.nav-link nav-cta):focus-visible {
+.nav-link:not(.nav-cta):hover,
+.nav-link:not(.nav-cta):focus-visible {
   background-color: transparent;
 }
 
-.nav-link:not(.nav-link nav-cta):hover::after,
-.nav-link:not(.nav-link nav-cta):focus-visible::after {
+.nav-link:not(.nav-cta):hover::after,
+.nav-link:not(.nav-cta):focus-visible::after {
   transform: scaleX(1);
 }
 .nav-cta {
