@@ -751,7 +751,7 @@ img {
 .site-footer {
   background-color: var(--wood-dark);
   color: #d9c9ae;
-  border-top: 2px solid var(--gold);
+  border-top: 2px solid var(--gold-light);
   padding: 2rem 0;
   text-align: center;
 }
