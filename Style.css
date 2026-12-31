@@ -24,8 +24,6 @@
   --wood-dark: #2c1b10;
   --wood-mid: #4a2e1b;
   --wood-light: #5c3a22;
-  --iron: #2f2f31;
-  --iron-highlight: #58585c;
   --font-display: 'Maragsa', Georgia, serif;
   --font-body: 'EB Garamond', Georgia, serif;
 }
@@ -304,10 +302,7 @@ img {
 }
 
 .wood-board {
-  position: relative;
-  border-radius: 10px;
-
-  background-image:
+background-image:
    linear-gradient(rgba(20, 12, 6, 0.35), rgba(20, 12, 6, 0.35)),
    url("images/board.jpg");
   background-size: cover;
@@ -325,34 +320,6 @@ img {
     inset 3px 3px 8px rgba(0, 0, 0, 0.9),
     0 12px 28px rgba(0, 0, 0, 0.55);
 }
-
-/* Forged-Iron Corner Brackets */
-.iron-corner {
-  position: absolute;
-  width: 20px;
-  height: 20px;
-  background: linear-gradient(135deg, var(--iron-highlight), var(--iron));
-  border: 1px solid #141416;
-  z-index: 5;
-  pointer-events: none;
-}
-
-.iron-corner::after {
-  content: "";
-  position: absolute;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 30% 30%, #9b9ba0, #1f1f22);
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-}
-
-.corner-tl { top: -12px; left: -12px;   border-radius: 10px 0 6px 0; }
-.corner-tr { top: -12px; right: -12px;  border-radius: 0 10px 0 6px; }
-.corner-bl { bottom: -12px; left: -12px;  border-radius: 0 6px 0 10px; }
-.corner-br { bottom: -12px; right: -12px; border-radius: 6px 0 10px 0; }
 
 /* Carved Wooden Plaque */
 .board-plaque {
