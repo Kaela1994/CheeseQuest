@@ -816,10 +816,10 @@ img {
     gap: 2rem;
   }
 
-  .card-tilt-1 { transform: rotate(-1deg); }
+  .card-tilt-1 { transform: rotate(0.8deg); }
   .card-tilt-2 { transform: rotate(0.8deg); }
   .card-tilt-3 { transform: rotate(0.8deg); }
-  .card-tilt-4 { transform: rotate(-1deg); }
+  .card-tilt-4 { transform: rotate(0.8deg); }
 
   .quest-card:hover {
     transform: rotate(0deg) translateY(-4px);
