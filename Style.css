@@ -177,7 +177,7 @@ img {
   gap: 0.5rem;
 }
 
-.nav-links a {
+.nav-link {
   position: relative;
   text-decoration: none;
 }
@@ -204,6 +204,7 @@ img {
 .nav-link:not(.nav-cta):focus-visible::after {
   transform: scaleX(1);
 }
+
 .nav-cta {
   background-color: var(--burgundy);
   color: #fff;
@@ -296,7 +297,6 @@ img {
   padding: 1.5rem 0 3.5rem;
 }
 
-/* Updating board to be more realistic */
 .wood-board {
  background-image:
    linear-gradient(rgba(20, 12, 6, 0.35), rgba(20, 12, 6, 0.35)),
