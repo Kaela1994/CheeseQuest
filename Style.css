@@ -310,6 +310,10 @@ img {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
  
  border: 16px solid #3a2213;
   border-top-color: #52321e;
