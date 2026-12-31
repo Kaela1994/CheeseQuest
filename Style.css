@@ -304,16 +304,16 @@ img {
 }
 
 .wood-board {
- background-image:
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+
+  background-image:
    linear-gradient(rgba(20, 12, 6, 0.35), rgba(20, 12, 6, 0.35)),
    url("images/board.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-
-  position: relative;
-  border-radius: 10px;
-  overflow: hidden;
  
  border: 16px solid #3a2213;
   border-top-color: #52321e;
@@ -334,7 +334,7 @@ img {
   height: 28px;
   background: linear-gradient(135deg, var(--iron-highlight), var(--iron));
   border: 1px solid #141416;
-  z-index: 2;
+  z-index: 5;
   pointer-events: none;
 }
 
